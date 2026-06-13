@@ -1,0 +1,78 @@
+.App {
+  text-align: center;
+}
+.Card-Dedign:hover{
+padding-bottom: 20px ;
+padding-top: 20px ;
+box-shadow: 0 7px 7px rgb(0,0,0,0.4);
+}
+.Icon-Check-Design-1{
+  color:#dca2e4 !important;
+   background-color:white !important;
+   border: solid #dca2e4 3px !important;
+   margin-left:1 !important;
+}
+.Icon-Check-Design-2{
+  color:white !important;
+   background-color:#dca2e4 !important;
+   border: solid #dca2e4 3px !important;
+   margin-left:1 !important;
+}
+.Card-Dedign{
+  transition: all 0.2s !important;
+}
+.Icon:hover{
+background-color: #eae9eac2 !important;
+}
+.Bn-Dedign:hover{
+  background-color:  #bc90cfb0 !important;
+}
+.Bn-Dedign{
+  text-transform: capitalize !important;
+  transition: 0.2s !important;
+  font-size: 30px !important;
+}
+.grid-style-none{
+  display: none !important;
+}
+.grid-style-show{
+   margin-top: "20px" !important;
+}
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+@font-face {
+  font-family: A;
+  src: url("../public/fonts/PlayfairDisplay-Medium.ttf");
+}
